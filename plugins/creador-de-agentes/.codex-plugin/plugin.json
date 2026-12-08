@@ -1,0 +1,17 @@
+{
+  "name": "creador-de-agentes",
+  "version": "1.0.0",
+  "description": "Crea, amplía, mejora y actualiza agentes de IA entrevistando paso a paso, en lenguaje sencillo.",
+  "author": {
+    "name": "Ronald Gamaliel Pérez"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Creador de agentes",
+    "shortDescription": "Crea agentes de IA con una entrevista paso a paso",
+    "longDescription": "Entrevista en lenguaje sencillo a la persona, decide si el trabajo es un agente, una familia o un coordinador con ayudantes, y construye la carpeta completa del agente. También amplía, mejora, rediseña, actualiza y adopta agentes existentes.",
+    "developerName": "Ronald Gamaliel Pérez",
+    "category": "Productivity",
+    "defaultPrompt": ["Quiero crear un agente nuevo", "Quiero mejorar un agente que ya tengo"]
+  }
+}

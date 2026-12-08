@@ -1,0 +1,20 @@
+{
+  "name": "agentes-ronald",
+  "interface": {
+    "displayName": "Agentes de Ronald"
+  },
+  "plugins": [
+    {
+      "name": "creador-de-agentes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/creador-de-agentes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

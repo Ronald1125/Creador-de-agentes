@@ -1,0 +1,15 @@
+{
+  "name": "agentes-ronald",
+  "owner": {
+    "name": "Ronald Gamaliel Pérez"
+  },
+  "description": "Herramientas privadas para crear y mantener agentes de IA.",
+  "plugins": [
+    {
+      "name": "creador-de-agentes",
+      "source": "./plugins/creador-de-agentes",
+      "description": "Crea, amplía, mejora y actualiza agentes de IA entrevistando paso a paso, en lenguaje sencillo.",
+      "version": "1.0.0"
+    }
+  ]
+}
