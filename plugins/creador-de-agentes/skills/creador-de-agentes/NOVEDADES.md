@@ -6,6 +6,19 @@ Para quien mantiene el creador: al publicar una versión nueva, agrega una secci
 
 ---
 
+## 1.0.1 — 2026-12-08
+
+Correcciones encontradas en las primeras pruebas (crear una familia de agentes y adoptar un agente hecho a mano).
+
+- Familias: el árbol de carpetas lista la subcarpeta de `Contexto/` de cada ayudante y la carpeta de revisiones.
+- Cada ayudante usa su propio archivo de pendientes, para que no se pisen.
+- Nombre genérico unificado para la subcarpeta de trabajo: `<caso>`.
+- Adoptar: el contenido real pasa a `AGENTS.md`, los originales se mueven al respaldo en vez de borrarse y se actualizan todas las menciones a nombres viejos.
+
+### Para agentes existentes
+
+- Si el agente es una familia y sus ayudantes comparten un solo `pendientes.md`: cambia en cada ayudante la ruta a `pendientes-<nombre-del-ayudante>.md`. Explicación para la persona: «Cada ayudante va a anotar sus dudas en su propio archivo, para que no se mezclen».
+
 ## 1.0.0 — 2026-12-08
 
 Primera versión.

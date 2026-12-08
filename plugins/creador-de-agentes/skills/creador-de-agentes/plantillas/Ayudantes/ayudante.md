@@ -13,11 +13,11 @@ Lee primero `AGENTS.md` (reglas comunes) y los documentos de [COMPLETAR: `Contex
 
 1. [COMPLETAR: paso concreto y comprobable]
 2. [COMPLETAR]
-3. Anota dudas, faltantes y exclusiones en `pendientes.md` del caso, cada una con un número (P01, P02…).
+3. Anota dudas, faltantes y exclusiones en `pendientes-[COMPLETAR: nombre del archivo de este ayudante, sin .md].md` del caso, cada una con un número (P01, P02…). Cada ayudante usa su propio archivo de pendientes.
 
 ## Qué escribes
 
-- Solo en `<Resultados>/<caso>/`: [COMPLETAR: archivos de este ayudante, con nombre que incluya la tarea].
+- Solo en `<Resultados>/<caso>/`: [COMPLETAR: archivos de este ayudante, con nombre que incluya la tarea] y su archivo de pendientes.
 - No escribes en `Contexto/`, `Memoria/`, `Ayudantes/` ni en archivos de otros ayudantes.
 - Antes de reemplazar un archivo tuyo, guarda la versión anterior con fecha.
 

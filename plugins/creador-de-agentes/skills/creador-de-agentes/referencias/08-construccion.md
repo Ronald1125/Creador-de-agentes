@@ -64,7 +64,8 @@ Crea también la carpeta de resultados con el nombre acordado (por ejemplo `Peri
 Revisa con búsqueda en los archivos, no de memoria:
 
 - [ ] No queda ningún `[COMPLETAR`, `<!-- GUÍA`, `<!-- SI ` ni `<!-- FIN SI` en ningún archivo del agente.
-- [ ] No queda ningún `<Resultados>` ni `<Nombre>` sin reemplazar.
+- [ ] No queda ningún `<Resultados>` ni `<Nombre>` sin reemplazar. (`<caso>` y `<nombre>` sí pueden quedar: son nombres genéricos que el agente entiende.)
+- [ ] En familias, cada ayudante tiene su subcarpeta en `Contexto/` y su propio archivo de pendientes.
 - [ ] Todas las carpetas que menciona `AGENTS.md` existen, y todas las carpetas que existen están explicadas en `AGENTS.md`.
 - [ ] Cada ayudante de `Ayudantes/` aparece en `AGENTS.md`, y cada ayudante que nombra `AGENTS.md` existe.
 - [ ] Cada receta tiene `name` igual al nombre de su carpeta y una `description`.

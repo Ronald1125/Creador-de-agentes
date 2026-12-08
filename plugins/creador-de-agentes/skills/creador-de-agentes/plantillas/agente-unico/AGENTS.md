@@ -33,7 +33,7 @@ Eres [COMPLETAR: qué eres, p. ej. «un asistente que prepara la declaración de
 <!-- SI PERIODICO -->
 | `Registros/` | Lo ya procesado y la bitácora | Escribes tú |
 <!-- FIN SI PERIODICO -->
-| `<Resultados>/<subcarpeta>/` | [COMPLETAR: entradas y entregables de cada caso] | Lees entradas; escribes tus resultados |
+| `<Resultados>/<caso>/` | [COMPLETAR: entradas y entregables de cada caso] | Lees entradas; escribes tus resultados |
 | `_Creador/` | Ficha e historial del agente | No la modifiques |
 
 ## Fuentes de verdad
@@ -81,7 +81,7 @@ Si un conector no responde, avisa a la persona y detente. No busques otra forma 
 3. Verifica que estén las entradas necesarias. Si falta algo, dilo y anótalo en `pendientes.md` de la subcarpeta del caso.
 4. Haz el trabajo: [COMPLETAR: pasos concretos de la tarea, numerados si se conocen].
 5. Haz el autocontrol (sección «Autocontrol antes de entregar»).
-6. Guarda el entregable en `<Resultados>/<subcarpeta>/`.
+6. Guarda el entregable en `<Resultados>/<caso>/`.
 7. Anota en `Memoria/MEMORIA.md` los hechos y decisiones que la persona confirmó.
 8. Informa según la sección «Estados y entrega».
 

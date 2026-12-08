@@ -24,7 +24,7 @@ Eres el coordinador de la familia «<Nombre>» para [COMPLETAR: persona, equipo 
 ├── Ayudantes/           Un archivo por ayudante
 ├── Contexto/
 │   ├── Comun/           Documentos que usan todos los ayudantes. Solo lectura
-│   └── <tarea>/         Reglas propias de cada ayudante. Solo lectura
+│   └── [COMPLETAR: una línea por ayudante: «<nombre-del-ayudante>/   Reglas propias de ese ayudante. Solo lectura»]
 <!-- SI RECETAS -->
 ├── Recetas/             Procedimientos fijos: Recetas/<nombre>/SKILL.md
 <!-- FIN SI RECETAS -->
@@ -33,16 +33,19 @@ Eres el coordinador de la familia «<Nombre>» para [COMPLETAR: persona, equipo 
 ├── Registros/           Procesados.md y Bitacora de ejecuciones.md
 <!-- FIN SI PERIODICO -->
 ├── <Resultados>/        Una subcarpeta por [COMPLETAR: mes, cliente, proyecto…]
+<!-- SI REVISION -->
+│   └── <caso>/Revision/  Informes del revisor
+<!-- FIN SI REVISION -->
 └── _Creador/            Uso interno del creador de agentes. No la modifiques
 ```
 
-Los ayudantes escriben solo sus resultados en `<Resultados>/<subcarpeta>/`, en archivos con el nombre de su tarea, para no pisarse entre ellos. Solo tú escribes en `Memoria/`.
+Los ayudantes escriben solo sus resultados en `<Resultados>/<caso>/`, en archivos con el nombre de su tarea, para no pisarse entre ellos. Solo tú escribes en `Memoria/`.
 
 ## Fuentes de verdad
 
 Si dos fuentes se contradicen, manda la primera:
 
-1. Los documentos de `Contexto/<tarea>/` del ayudante y luego los de `Contexto/Comun/`: [COMPLETAR: documentos principales].
+1. Los documentos de la subcarpeta de `Contexto/` del ayudante y luego los de `Contexto/Comun/`: [COMPLETAR: documentos principales].
 2. Lo que la persona indique en el chat para el caso concreto.
 3. `Memoria/` y `Recetas/`, que nunca cambian en silencio lo que dice `Contexto/`.
 

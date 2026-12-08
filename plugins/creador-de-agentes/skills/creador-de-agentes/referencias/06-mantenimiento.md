@@ -63,7 +63,11 @@ Repite solo las partes de la entrevista que cambian:
    - `AGENT.md` → `AGENTS.md` (y crear `CLAUDE.md` que apunte a él).
    - Ayudantes en `.agents/` → `Ayudantes/`.
    - Falta separar la memoria si es de equipo.
-   Respeta los nombres de carpetas que la persona ya usa (por ejemplo, `Skill/`, `Periodos/`) si prefiere mantenerlos, y actualiza las referencias en la ficha.
+   Respeta los nombres de carpetas que la persona ya usa (por ejemplo, `Skill/`, `Periodos/`) si prefiere mantenerlos, y anótalos en la ficha.
+   Al aplicar los ajustes aceptados:
+   - Si `AGENTS.md` solo remite a otro archivo (por ejemplo, a `AGENT.md`), el contenido real pasa a `AGENTS.md`.
+   - Los archivos y carpetas que se reemplazan o renombran no se borran: los originales se **mueven** a la carpeta de respaldo (sección 6), y lo renombrado se mueve a su nuevo nombre.
+   - Actualiza **todas** las menciones a los nombres viejos en `AGENTS.md`, los ayudantes, `LEEME.md` y cualquier otro archivo de instrucciones. Después busca en esos archivos los nombres viejos y confirma que no queda ninguno (no busques dentro de resultados ni de carpetas de trabajo).
 4. Crea `_Creador/` y registra la adopción en el historial con la versión actual del creador.
 5. Agrega el agente al índice.
 
@@ -80,6 +84,6 @@ Repite solo las partes de la entrevista que cambian:
 ## 6. Cómo hacer el respaldo
 
 1. Crea `_Creador/Respaldos/AAAA-MM-DD_HHMM/`.
-2. Copia ahí los archivos que vas a cambiar o que definen el agente: `AGENTS.md`, `CLAUDE.md`, `Ayudantes/`, `Recetas/` y `_Creador/Ficha del agente.md`. No copies `Contexto/`, `Memoria/`, `Registros/`, resultados ni otros respaldos.
+2. Copia ahí (o mueve, si se van a reemplazar o renombrar) los archivos que vas a cambiar o que definen el agente: `AGENTS.md`, `CLAUDE.md`, `Ayudantes/`, `Recetas/` y `_Creador/Ficha del agente.md` (en una adopción, los que existan con otro nombre, como `AGENT.md` o `.agents/`). No copies `Contexto/`, `Memoria/`, `Registros/`, resultados ni otros respaldos.
 3. Si hay más de 3 respaldos, **no los borres**: dile a la persona que puede eliminar los más antiguos y cuáles son.
 4. Si la persona quiere deshacer un cambio, restaura desde el respaldo y anótalo en el historial.
