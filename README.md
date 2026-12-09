@@ -14,6 +14,10 @@ Acepta la invitación al repositorio y pega en Claude Code o Codex el mensaje de
 
 La instalación manual de abajo es para quien prefiera hacerlo a mano.
 
+## Autoría y licencia
+
+Creado por el equipo de PlannerApp Technologies SRL. Uso solo para personas autorizadas, según la [licencia de uso](LICENCIA.md): se puede usar para el propio trabajo o el de la propia organización, no para ofrecer servicios a terceros ni compartirlo sin autorización por escrito. Los agentes que crees son tuyos. Más información en [ACERCA_DE.md](ACERCA_DE.md).
+
 ## Requisitos
 
 - Cuenta de GitHub con acceso a este repositorio (lo da el administrador).

@@ -1,8 +1,12 @@
 {
   "name": "creador-de-agentes",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Crea, amplía, mejora y actualiza agentes de IA entrevistando paso a paso, en lenguaje sencillo.",
   "author": {
-    "name": "Ronald Gamaliel Pérez"
-  }
+    "name": "PlannerApp Technologies SRL",
+    "email": "rperez@plannerapp.net",
+    "url": "https://plannerapp.net"
+  },
+  "homepage": "https://plannerapp.net",
+  "license": "SEE LICENSE IN LICENCIA.md"
 }

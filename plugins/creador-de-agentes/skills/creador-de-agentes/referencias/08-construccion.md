@@ -56,7 +56,7 @@ Crea también la carpeta de resultados con el nombre acordado (por ejemplo `Peri
 
 1. Escribe en imperativo y con frases comprobables ("Redondea a dos decimales", no "intenta ser preciso").
 2. Usa las palabras de la persona para las reglas del negocio. No inventes reglas: si falta una, pregunta o anótala como supuesto en la ficha.
-3. Mantén `AGENTS.md` por debajo de 150 líneas y cada ayudante por debajo de 60. El detalle largo va en `Contexto/`.
+3. Mantén `AGENTS.md` por debajo de 170 líneas y cada ayudante por debajo de 60. El detalle largo va en `Contexto/`.
 4. No copies datos reales de clientes o personas en las instrucciones.
 5. Si la persona entregó documentos de referencia durante la entrevista, cópialos a `Contexto/` (en familias, a la subcarpeta correcta) y nómbralos en la sección de fuentes de verdad.
 

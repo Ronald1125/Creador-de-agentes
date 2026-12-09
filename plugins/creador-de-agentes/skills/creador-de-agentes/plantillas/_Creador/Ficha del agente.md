@@ -7,7 +7,7 @@ Archivo del creador de agentes. Sirve para ampliar, mejorar o actualizar este ag
 | Campo | Valor |
 |---|---|
 | Nombre | <Nombre> |
-| Versión del creador | [COMPLETAR: contenido de VERSION] |
+| Creado con | Creador de agentes de PlannerApp, versión [COMPLETAR: contenido de VERSION] |
 | Creado | [COMPLETAR: AAAA-MM-DD] |
 | Última modificación | [COMPLETAR: AAAA-MM-DD] |
 | Forma | [COMPLETAR: agente único / familia / coordinador] |

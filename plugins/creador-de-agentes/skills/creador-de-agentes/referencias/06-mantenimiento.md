@@ -38,7 +38,7 @@ No le nombres los modos a la persona; solo actúa.
 5. Si la persona trae un documento largo nuevo (libro, manual, norma), aplica `09-documentos-grandes.md`, aunque no haya tarea nueva.
 
 ### 4.2 Mejorar (algo no funciona o hay que ajustarlo)
-1. Pide un caso concreto donde falló: "¿Me muestras un ejemplo donde no hizo lo que esperabas?"
+1. Revisa `Memoria/MEMORIA.md`: si hay lecciones que se repiten o que cambian cómo se hace el trabajo, propón llevarlas a `Contexto/` o a una receta; si la memoria es larga, propón resumirla. Después, pide un caso concreto donde falló: "¿Me muestras un ejemplo donde no hizo lo que esperabas?"
 2. Revisa las instrucciones y encuentra la causa: regla que falta, regla ambigua, documento de referencia que falta, ayudante sobrecargado.
 3. Propón el cambio en palabras sencillas: "Le voy a agregar esta regla: …". Corrige las instrucciones, no el resultado a mano.
 4. Si la causa es que un ayudante hace demasiadas cosas, propón dividirlo (Ampliar).
@@ -53,6 +53,7 @@ Repite solo las partes de la entrevista que cambian:
 ### 4.4 Actualizar (mejoras de una versión nueva del creador)
 1. Lee `NOVEDADES.md` desde la versión de la ficha hasta la actual.
 2. Para cada versión, toma la sección "Para agentes existentes". Si dice "nada", sáltala.
+2b. Aprovecha para revisar la memoria del agente: propone llevar a reglas las lecciones que se repiten.
 3. Explica cada mejora en una línea sencilla y pregunta cuáles aplicar: "Hay 3 mejoras: … ¿Cuáles quieres?"
 4. Aplica solo las aceptadas. Las rechazadas, anótalas en el historial como "no aplicada por decisión de la persona".
 5. Actualiza la versión en la ficha **solo** si se revisaron todas las versiones intermedias (aunque se rechacen mejoras).

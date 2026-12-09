@@ -6,7 +6,9 @@
 2. Abre Claude Code o Codex (en la app o en la terminal).
    - En la app de escritorio de ChatGPT: elige **Codex** en el menú de arriba a la izquierda (no «Chat» ni «Work») y abre una carpeta de tu computadora.
    - En la app de escritorio de Claude: usa la pestaña **Code**, no una conversación normal.
-3. Copia y pega el mensaje de abajo, completo. La IA hace el resto y te avisa cuando tengas que hacer algo, por ejemplo iniciar sesión en GitHub en el navegador.
+3. Copia y pega el mensaje de abajo, completo.
+
+Al instalarlo y usarlo aceptas la [licencia de uso](LICENCIA.md) de PlannerApp Technologies SRL. La IA hace el resto y te avisa cuando tengas que hacer algo, por ejemplo iniciar sesión en GitHub en el navegador.
 
 ---
 
@@ -25,7 +27,8 @@ Instala el plugin «creador-de-agentes» del repositorio privado de GitHub Ronal
    - En Codex: ejecuta «codex plugin marketplace add Ronald1125/creador-de-agentes» y después «codex plugin add creador-de-agentes@agentes-ronald».
    - Si falla al descargar por SSH, vuelve a intentarlo con la variable de entorno CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1.
 5. Comprueba que quedó instalado («claude plugin list» o «codex plugin list») y dime la versión.
-6. Explícame en dos o tres líneas cómo usarlo: que tengo que cerrar y volver a abrir Claude Code o Codex, y que después basta con escribir «quiero crear un agente nuevo» o «quiero mejorar un agente que ya tengo».
+6. Lee el archivo LICENCIA.md del plugin y resúmeme en dos líneas qué puedo y qué no puedo hacer con él.
+7. Explícame en dos o tres líneas cómo usarlo: que tengo que cerrar y volver a abrir Claude Code o Codex, y que después basta con escribir «quiero crear un agente nuevo» o «quiero mejorar un agente que ya tengo».
 
 Si algo falla, explícame qué pasó con palabras sencillas y qué tengo que hacer. No uses contraseñas ni claves: el inicio de sesión lo hago yo en el navegador.
 ```

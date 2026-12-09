@@ -1,7 +1,7 @@
 {
   "name": "agentes-ronald",
   "interface": {
-    "displayName": "Agentes de Ronald"
+    "displayName": "Agentes de PlannerApp"
   },
   "plugins": [
     {

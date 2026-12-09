@@ -1,15 +1,16 @@
 {
   "name": "agentes-ronald",
   "owner": {
-    "name": "Ronald Gamaliel Pérez"
+    "name": "PlannerApp Technologies SRL",
+    "email": "rperez@plannerapp.net"
   },
-  "description": "Herramientas privadas para crear y mantener agentes de IA.",
+  "description": "Herramientas privadas de PlannerApp para crear y mantener agentes de IA. Uso solo con autorización; ver LICENCIA.md.",
   "plugins": [
     {
       "name": "creador-de-agentes",
       "source": "./plugins/creador-de-agentes",
       "description": "Crea, amplía, mejora y actualiza agentes de IA entrevistando paso a paso, en lenguaje sencillo.",
-      "version": "1.2.0"
+      "version": "1.2.1"
     }
   ]
 }

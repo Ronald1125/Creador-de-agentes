@@ -6,6 +6,17 @@ Para quien mantiene el creador: al publicar una versión nueva, agrega una secci
 
 ---
 
+## 1.2.1 — 2026-12-09
+
+- **Memoria más clara:** el agente propone qué anotar y lo guarda solo con el sí de la persona; anota sobre todo correcciones y decisiones que sirven para casos parecidos; no borra lo viejo cuando algo lo contradice, lo marca como reemplazado; sugiere convertir en reglas las lecciones que se repiten; propone resumir la memoria cuando crece; y cuando trabaja sin supervisión no escribe en ella, solo deja propuestas.
+- **Autoría y licencia:** se agregan `LICENCIA.md` y `ACERCA_DE.md`. El creador se presenta como herramienta de PlannerApp y la ficha de cada agente indica con qué versión se creó.
+- En los modos Mejorar y Actualizar, el creador revisa la memoria del agente y propone llevar a reglas las lecciones que se repiten.
+
+### Para agentes existentes
+
+- Reemplazar la sección «Memoria» de `AGENTS.md` por la versión nueva de la plantilla que corresponda (único, familia o coordinador), y el paso del flujo que dice «Anota en la memoria…» por «propón anotarlas». Explicación para la persona: «Desde ahora tu agente te va a preguntar antes de anotar algo en su memoria, y te va a sugerir convertir en reglas lo que se repite».
+- Revisar la memoria actual: si hay lecciones repetidas, proponer llevarlas a `Contexto/` o a una receta.
+
 ## 1.2.0 — 2026-12-08
 
 Lecciones del primer agente real creado con Codex («Facturas personales»), donde el trabajo diario quedó en un flujo de Power Automate que no lee la carpeta del agente.
