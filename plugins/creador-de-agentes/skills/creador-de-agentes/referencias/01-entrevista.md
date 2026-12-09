@@ -84,7 +84,7 @@ Cada pregunta indica qué averiguar, cómo decirlo y qué sugerir. Adapta la red
 
 ### 11. Cuándo trabaja
 - **Decir:** "¿Tú le vas a pedir el trabajo cuando lo necesites, o debe hacerlo solo cada cierto tiempo?"
-- **Sale:** a pedido o periódico (lee `05-ejecucion-periodica.md` si es periódico).
+- **Sale:** a pedido o periódico. Si es periódico, lee `05-ejecucion-periodica.md`: la siguiente pregunta es **quién** hace el trabajo de rutina (la IA, una automatización sin IA o una mezcla).
 
 ### 12. Nombre, orden y frases
 - **Nombre:** "¿Cómo quieres llamarlo?" Sugiere uno corto y claro según la tarea ("Revisión de planos", "Facturas IVA").

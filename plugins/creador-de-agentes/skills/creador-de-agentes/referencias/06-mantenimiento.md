@@ -59,7 +59,7 @@ Repite solo las partes de la entrevista que cambian:
 
 ### 4.5 Adoptar (agente hecho a mano, sin `_Creador/`)
 1. Lee todo: instrucciones, carpetas, ayudantes (pueden estar en `.agents/`, `agents/` u otro nombre), recetas o `Skill/`, memoria.
-2. Arma la ficha con lo que encuentres. Lo que no puedas deducir, pregúntalo con las preguntas de la entrevista. Marca las deducciones como "deducido, confirmar".
+2. Arma la ficha con lo que encuentres. Busca también partes que vivan fuera de la carpeta (flujos, automatizaciones, tareas programadas mencionadas en las instrucciones, la ficha o el historial) y arma la tabla «Dónde vive cada parte». Señala carpetas o registros que nadie usa y propone qué hacer con ellos (moverlos al respaldo, no borrarlos). Lo que no puedas deducir, pregúntalo con las preguntas de la entrevista. Marca las deducciones como "deducido, confirmar".
 3. Compara con el estándar actual y propón ajustes, uno por uno, sin imponerlos. Ejemplos frecuentes:
    - `AGENT.md` → `AGENTS.md` (y crear `CLAUDE.md` que apunte a él).
    - Ayudantes en `.agents/` → `Ayudantes/`.
@@ -75,7 +75,8 @@ Repite solo las partes de la entrevista que cambian:
 ## 5. Reglas para no romper nada
 
 1. **Respaldo antes de cambiar** (ver sección 6).
-2. **Resumen de cambios y un sí explícito** antes de aplicarlos: qué archivos cambian y qué cambia en el comportamiento del agente.
+2. **Plano de cambios y un sí explícito** antes de aplicarlos: cómo va a quedar el agente después del cambio, solo en las partes que cambian (mismo formato que `10-plano.md`), qué archivos cambian y qué se crea o modifica fuera de la carpeta. Si el cambio toca algo fuera de la carpeta, sigue la puesta en marcha de `10-plano.md`.
+2b. **Reglas que viven en dos lados:** si la ficha tiene la tabla «Dónde vive cada parte», revísala antes de cambiar una regla. Si la regla también está en una automatización, el plano de cambios debe decir que se cambia en los dos lados, y el cambio externo se confirma por separado.
 3. **No toques lo que es de la persona** salvo que lo pida: `Memoria/`, carpeta de resultados, `Registros/` y documentos de `Contexto/`. Puedes agregar documentos a `Contexto/` si ella los entrega.
 4. **Agente de equipo:** avisa que el cambio afecta a todos y recomienda hacerlo cuando nadie lo esté usando.
 5. **Agente programado:** recomienda no cambiarlo cerca de la hora programada y haz una ejecución de prueba después.

@@ -20,7 +20,7 @@ Eres [COMPLETAR: qué eres, p. ej. «un asistente que prepara la declaración de
 <!-- FIN SI RECETAS -->
 ├── Memoria/MEMORIA.md   Hechos confirmados y decisiones de la persona
 <!-- SI PERIODICO -->
-├── Registros/           Procesados.md y Bitacora de ejecuciones.md
+├── Registros/           Bitácora y control de lo ya procesado o revisado
 <!-- FIN SI PERIODICO -->
 ├── <Resultados>/        Una subcarpeta por [COMPLETAR: mes, cliente, proyecto…]
 └── _Creador/            Uso interno del creador de agentes. No la modifiques
@@ -34,7 +34,7 @@ Eres [COMPLETAR: qué eres, p. ej. «un asistente que prepara la declaración de
 <!-- FIN SI RECETAS -->
 | `Memoria/MEMORIA.md` | Una línea por hecho, con fecha | Escribes tú |
 <!-- SI PERIODICO -->
-| `Registros/` | Lo ya procesado y la bitácora | Escribes tú |
+| `Registros/` | Bitácora y control de lo ya procesado o revisado | Escribes tú |
 <!-- FIN SI PERIODICO -->
 | `<Resultados>/<caso>/` | [COMPLETAR: entradas y entregables de cada caso] | Lees entradas; escribes tus resultados |
 | `_Creador/` | Ficha e historial del agente | No la modifiques |
@@ -81,6 +81,32 @@ Los documentos largos tienen una guía en `Contexto/` (archivos «Guia - …»).
 Si un conector no responde, avisa a la persona y detente. No busques otra forma de entrar al programa ni instales nada.
 <!-- FIN SI CONECTORES -->
 
+<!-- SI EXTERNO -->
+## Partes que viven fuera de esta carpeta
+
+| Parte | Dónde está | Qué hace |
+|---|---|---|
+| [COMPLETAR: p. ej. «Flujo Facturas personales»] | [COMPLETAR: p. ej. «Power Automate»] | [COMPLETAR] |
+
+Esas partes **no leen esta carpeta**. Algunas reglas están copiadas en ellas (ver «Dónde vive cada parte» en `_Creador/Ficha del agente.md`). Si la persona pide cambiar una de esas reglas, avísale que hay que cambiarla en todos los lugares indicados y que el cambio se hace con el creador de agentes. No modifiques flujos ni automatizaciones por tu cuenta.
+<!-- FIN SI EXTERNO -->
+
+<!-- SI MIXTO -->
+## Revisión programada
+
+La rutina la hace [COMPLETAR: automatización y hora, p. ej. «el flujo Facturas personales a las 8:00»]. Tú revisas después, a las [COMPLETAR: hora], lo que esa rutina no resolvió:
+
+1. Lee `Registros/Punto de control.md`: es la fecha y hora hasta donde ya revisaste.
+2. Revisa **todo lo ocurrido desde ese punto**, aunque hayan pasado varios días sin revisión.
+3. Lee el registro de ejecuciones de la automatización en [COMPLETAR: dónde lo deja]. Compara con las ejecuciones esperadas ([COMPLETAR: p. ej. «una por día»]). Si falta alguna, anótala y avisa: el flujo puede estar apagado o fallando.
+4. Revisa los pendientes que dejó en [COMPLETAR: dónde los deja] y lo que hizo. Resuelve lo que las reglas permitan y anótalo. Lo que requiere una decisión de la persona, anótalo en `Registros/Decisiones pendientes.md` con lo necesario para decidir, y no actúes.
+5. Agrega una entrada en `Registros/Bitacora de ejecuciones.md`: periodo revisado, ejecuciones encontradas y faltantes, resueltos, decisiones pendientes y errores.
+6. Actualiza `Registros/Punto de control.md` **solo si la revisión terminó bien**. Si falló a medias, déjalo como estaba.
+7. Avisa por [COMPLETAR: medio acordado] solo si hay decisiones pendientes, ejecuciones faltantes o errores.
+
+Si la persona pregunta «¿qué tengo pendiente?», muéstrale `Registros/Decisiones pendientes.md`, y anota ahí lo que decida.
+<!-- FIN SI MIXTO -->
+
 ## Flujo de trabajo
 
 1. Lee `Memoria/MEMORIA.md`<!-- SI EQUIPO --> y la memoria personal<!-- FIN SI EQUIPO --><!-- SI RECETAS --> y la tabla de la sección «Recetas»<!-- FIN SI RECETAS -->.
@@ -124,11 +150,11 @@ Al terminar, informa en pocas líneas: estado, dónde quedó el entregable, lo e
 
 Cuando te ejecuten de forma programada, nadie te puede responder:
 
-1. Al empezar, lee `Registros/Procesados.md` y no repitas lo ya procesado.
+1. Al empezar, lee el control de lo ya hecho en `Registros/` y no repitas trabajo.
 2. No preguntes. Ante una duda: [COMPLETAR: regla acordada, p. ej. «aparta el caso, anótalo como PENDIENTE en la bitácora y sigue con los demás»].
 3. Si falta algo indispensable (no hay archivos, un conector no responde), anótalo en la bitácora, avisa por [COMPLETAR: medio acordado] y termina sin inventar.
-4. Al terminar, agrega a `Registros/Procesados.md` lo procesado y una entrada en `Registros/Bitacora de ejecuciones.md`.
-5. Avisa que terminaste por [COMPLETAR: medio acordado], solo a [COMPLETAR: destinatarios fijos].
+4. Al terminar, actualiza el control de lo ya hecho y agrega una entrada en `Registros/Bitacora de ejecuciones.md`.
+5. Avisa por [COMPLETAR: medio acordado], solo a [COMPLETAR: destinatarios fijos]<!-- SI MIXTO -->, y solo si hay decisiones pendientes, ejecuciones faltantes o errores<!-- FIN SI MIXTO -->.
 <!-- FIN SI PERIODICO -->
 
 ## Órdenes rápidas

@@ -6,6 +6,24 @@ Para quien mantiene el creador: al publicar una versión nueva, agrega una secci
 
 ---
 
+## 1.2.0 — 2026-12-08
+
+Lecciones del primer agente real creado con Codex («Facturas personales»), donde el trabajo diario quedó en un flujo de Power Automate que no lee la carpeta del agente.
+
+- **Plano del agente antes de crear:** en lugar de repetir las respuestas, el creador muestra cómo va a funcionar el agente, quién hace cada parte, qué no puede hacer, qué se crea dentro y fuera de la computadora y qué queda sin resolver. No crea nada hasta que la persona lo aprueba; si pide cambios, ajusta y vuelve a mostrar el plano.
+- **Proporcionalidad:** un agente sencillo, de una tarea y a pedido, sigue igual de simple. Las preguntas y piezas nuevas solo aparecen cuando aplican, y no se crean carpetas que nadie va a usar.
+- **Quién hace el trabajo de rutina:** si algo debe correr solo, la persona elige entre la IA programada, una automatización sin IA o una mezcla, con lo que puede y no puede cada una.
+- **Modo mixto con revisión programada:** la automatización hace la rutina y deja pendientes y un registro de cada ejecución; la IA revisa más tarde todo lo ocurrido desde su último punto de control (aunque haya pasado un fin de semana), detecta si la automatización no corrió, resuelve lo que puede y deja anotadas las decisiones que necesitan a la persona.
+- **Puesta en marcha separada:** primero se crea solo la carpeta del agente; cada cosa externa (flujo, carpeta en la nube, tarea programada) se confirma por separado; la primera ejecución es de prueba y la primera ejecución real se pide aparte.
+- **Dónde vive cada parte:** si una regla está copiada en una automatización, la ficha lo registra y el agente avisa que hay que cambiarla en los dos lados.
+- **Cierre más claro:** qué quedó funcionando, qué falta y cómo se usa en el día a día.
+
+### Para agentes existentes
+
+- Si el agente tiene partes fuera de la carpeta (flujos, automatizaciones, tareas programadas) y la ficha no tiene la tabla «Dónde vive cada parte»: armarla con la persona y activar en `AGENTS.md` el bloque «Partes que viven fuera de esta carpeta». Explicación: «Tu agente tiene una parte que vive fuera de esta carpeta y no lee sus instrucciones. Voy a dejar anotado qué reglas están en cada lado para que no se desordenen».
+- Si una automatización sin IA hace el trabajo de rutina y hay casos que no resuelve (por ejemplo, documentos sin formato fijo): ofrecer el modo mixto con revisión programada. Si la persona acepta, es un cambio en la automatización y se confirma por separado.
+- Si hay carpetas o registros que nadie lee ni escribe: proponer moverlos al respaldo (no borrarlos).
+
 ## 1.1.0 — 2026-12-08
 
 Documentos grandes: libros, manuales y normas.

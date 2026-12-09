@@ -15,6 +15,7 @@ Archivo del creador de agentes. Sirve para ampliar, mejorar o actualizar este ag
 | Ejecución | [COMPLETAR: a pedido / programada] |
 | Ubicación | [COMPLETAR: ruta local y, si es de equipo, ubicación en SharePoint] |
 | Carpeta de resultados | [COMPLETAR: nombre y cómo se ordena] |
+| Plano aprobado | [COMPLETAR: AAAA-MM-DD] |
 | Prueba con caso real | [COMPLETAR: hecha el AAAA-MM-DD / pendiente] |
 
 ## Respuestas de la entrevista
@@ -49,16 +50,34 @@ Archivo del creador de agentes. Sirve para ampliar, mejorar o actualizar este ag
 - Carpeta compartida creada: [COMPLETAR: AAAA-MM-DD, método: conector / carpeta sincronizada / manual]
 <!-- FIN SI EQUIPO -->
 
-<!-- SI PERIODICO -->
-## Ejecución programada
+<!-- SI RUTINA -->
+## Trabajo de rutina
 
-- Frecuencia y hora: [COMPLETAR]
-- Dónde corre: [COMPLETAR: esta computadora / nube]
+- Quién lo hace: [COMPLETAR: la IA sola / automatización sin IA / mixto] — por qué: [COMPLETAR]
+- Automatización: [COMPLETAR: nombre, herramienta y hora, o «no aplica»]
+- IA programada: [COMPLETAR: hora, dónde corre (esta computadora / nube) y método de programación, o «no aplica»]
 - Cómo avisa: [COMPLETAR]
 - Regla ante dudas: [COMPLETAR]
-- Mensaje fijo de arranque: «[COMPLETAR]»
-- Método de programación: [COMPLETAR]
-<!-- FIN SI PERIODICO -->
+- Mensaje fijo de arranque de la IA: [COMPLETAR: «…» o «no aplica»]
+- Qué no puede hacer cada parte: [COMPLETAR]
+<!-- FIN SI RUTINA -->
+
+<!-- SI EXTERNO -->
+## Dónde vive cada parte
+
+| Regla o parte | Dónde está | Si se cambia, cambiar también |
+|---|---|---|
+| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+
+## Puesta en marcha
+
+| Qué | Dónde | Confirmado por la persona | Estado |
+|---|---|---|---|
+| [COMPLETAR: p. ej. «Flujo Facturas personales»] | [COMPLETAR] | [COMPLETAR: AAAA-MM-DD] | [COMPLETAR: creado y probado / a cargo de la persona / pendiente] |
+
+- Primera ejecución de prueba: [COMPLETAR: AAAA-MM-DD y resultado, o «pendiente»]
+- Primera ejecución real: [COMPLETAR: AAAA-MM-DD, confirmada por la persona, o «pendiente»]
+<!-- FIN SI EXTERNO -->
 
 <!-- SI GUIAS -->
 ## Documentos grandes

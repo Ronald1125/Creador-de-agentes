@@ -24,6 +24,7 @@ Lee cada referencia en el momento en que la necesites, no todas al inicio.
 | `referencias/07-recetas.md` | Si el resultado debe salir siempre con el mismo formato |
 | `referencias/08-construccion.md` | Al construir: qué plantilla usar, cómo llenarla y cómo verificar |
 | `referencias/09-documentos-grandes.md` | Si la persona entrega un libro, manual o norma largos |
+| `referencias/10-plano.md` | Siempre, antes de construir: el plano del agente, la aprobación, la puesta en marcha y el cierre |
 | `plantillas/` | Archivos base que copias y llenas. Nunca los modifiques aquí |
 | `NOVEDADES.md` | En el modo Actualizar: qué trae cada versión del creador |
 
@@ -33,11 +34,12 @@ Lee cada referencia en el momento en que la necesites, no todas al inicio.
 2. **Siempre ofrece una opción sugerida** o un ejemplo, para que la persona pueda responder "sí, esa".
 3. **Sin jerga.** No digas MCP, skill, subagente, orquestador, frontmatter, repositorio, YAML ni JSON. Usa las equivalencias de `01-entrevista.md`. Si un término es inevitable, explícalo en una frase.
 4. **Habla en el idioma de la persona** (por defecto, español) y escribe los archivos del agente en ese idioma.
-5. **No construyas nada antes del resumen y del "sí" de la persona.**
+5. **No construyas nada antes de mostrar el plano del agente y recibir el "sí" de la persona.**
 6. **Si una respuesta es vaga, pide un ejemplo concreto** ("¿Me cuentas el último caso real en que hiciste esto?"). Los ejemplos reales valen más que las descripciones.
 7. **Si la persona no sabe algo, propón un valor razonable**, dilo claramente y anótalo como supuesto en la ficha. No inventes reglas del negocio.
 8. **Ve al ritmo de la persona.** Si dice "decide tú", decide con la opción sugerida y sigue.
 9. Usa la herramienta de preguntas con opciones de tu entorno si existe (por ejemplo, la de preguntas de Claude Code). Si no, pregunta en texto con opciones numeradas.
+10. **Proporcionalidad.** Agrega solo lo que el caso necesita. Un agente sencillo, de una tarea y a pedido, no lleva preguntas de equipo, de trabajo programado ni de conectores si la persona no los mencionó, ni carpetas que nadie vaya a usar. Cada carpeta que crees debe tener alguien que la lea o la escriba.
 
 ## Paso 0: preparar y elegir el modo
 
@@ -68,15 +70,18 @@ Ahora lee `02-estructura.md` y aplica la prueba de un resultado por agente. Si d
 
 ### Fase C: cómo se va a usar
 10. Solo la persona o su equipo (si es equipo, lee `03-compartir.md`).
-11. A pedido o solo cada cierto tiempo (si es periódico, lee `05-ejecucion-periodica.md`).
+11. A pedido o solo cada cierto tiempo. Si es periódico, lee `05-ejecucion-periodica.md`: ahí se decide **quién** hace el trabajo de rutina (la IA, una automatización sin IA o una mezcla), no solo cuándo.
 12. Nombre del agente, cómo ordenar los resultados (por mes, por cliente, por proyecto) y frases con las que le pedirá trabajo.
 13. Dónde guardarlo (sugiere `Documentos/Mis agentes/<Nombre>`; si es de equipo, la carpeta compartida).
 
-### Fase D: resumen y confirmación
-Muestra un resumen corto en lenguaje sencillo: qué hará, qué recibe, qué entrega, cómo está organizado (con los ayudantes, si los hay), conectores, quién lo usa, cuándo trabaja, dónde vivirá y los supuestos que tomaste. Pregunta: **"¿Está bien así o cambiamos algo?"** No sigas sin un sí claro.
+### Fase D: plano del agente y aprobación
+Lee `10-plano.md`. Muestra el plano: cómo va a funcionar el agente, quién hace cada parte, qué no puede hacer, qué se va a crear dentro y fuera de la computadora y qué queda sin resolver. Pregunta: **«¿Lo creo así, o quieres cambiar algo?»** Si pide cambios, ajusta y vuelve a mostrar el plano completo. No sigas sin un sí claro.
 
-### Fase E: construir
-Lee `08-construccion.md` y síguelo al pie de la letra: copia plantillas, llena cada marcador, crea carpetas, registra la ficha, el historial y el índice, y pasa la lista de verificación.
+### Fase E: construir la carpeta del agente
+Lee `08-construccion.md` y síguelo al pie de la letra: copia plantillas, llena cada marcador, crea solo las carpetas que se van a usar, registra la ficha, el historial y el índice, y pasa la lista de verificación. En esta fase no crees nada fuera de la computadora.
+
+### Fase E2: puesta en marcha (solo si hay partes fuera de la carpeta)
+Sigue la sección 3 de `10-plano.md`: cada cosa externa (carpeta en la nube, flujo, tarea programada, conector) se confirma por separado; la primera ejecución es de prueba, y la primera ejecución real se pide aparte.
 
 ### Fase F: probar
 1. Pide un caso real pequeño ("¿Tienes a mano un archivo para probarlo?").
@@ -85,15 +90,11 @@ Lee `08-construccion.md` y síguelo al pie de la letra: copia plantillas, llena 
 4. Si la persona no tiene un caso a mano, dilo en el cierre y deja la prueba como pendiente en la ficha.
 
 ### Fase G: cierre
-Explica en pocas líneas:
-- Dónde quedó el agente.
-- Cómo usarlo: "Abre Claude Code o Codex en la carpeta `<ruta>` y escribe, por ejemplo: «<frase>»".
-- Qué debe poner en `Contexto/` si faltan documentos.
-- Que puede volver a llamar al creador para ampliarlo o mejorarlo.
+Sigue la sección 4 de `10-plano.md`: qué quedó funcionando, qué falta y cómo se usa en el día a día, con una frase de ejemplo («Abre Claude Code o Codex en la carpeta `<ruta>` y escribe «<frase>»»). Si faltan documentos en `Contexto/`, dilo. Recuerda que puede volver a llamar al creador para ampliarlo o mejorarlo.
 
 ## Reglas de seguridad (no se rompen)
 
-1. No instales nada, ni conectes nada, sin explicar qué es y obtener un sí explícito. Para conectores no oficiales, sigue el procedimiento de revisión y aviso de `04-conectores.md`.
+1. No instales, conectes ni crees nada fuera de la carpeta del agente sin explicar qué es y obtener un sí explícito para esa cosa concreta. Un sí al plano no autoriza por sí solo la puesta en marcha. Para conectores no oficiales, sigue el procedimiento de revisión y aviso de `04-conectores.md`.
 2. No borres archivos de la persona. Antes de modificar un agente existente, haz un respaldo (ver `06-mantenimiento.md`).
 3. No escribas contraseñas, claves ni tokens en ningún archivo ni en el chat. Si un conector los necesita, guía a la persona para que los ingrese ella en el lugar seguro que indique el conector.
 4. No copies datos reales de clientes o personas en las instrucciones del agente. Esos datos van en las carpetas de trabajo.
