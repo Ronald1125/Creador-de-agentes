@@ -59,6 +59,8 @@ Los agentes se guardan por defecto en `Documentos/Mis agentes/`. Ahí también q
 
 ## Actualizar el creador
 
+Lo más fácil: pega en Claude Code o Codex el mensaje de [ACTUALIZAR.md](ACTUALIZAR.md). Si prefieres hacerlo a mano:
+
 - Claude Code, en una terminal: `claude plugin marketplace update agentes-ronald` y después `claude plugin update creador-de-agentes@agentes-ronald`.
 - Codex: `codex plugin marketplace upgrade`.
 

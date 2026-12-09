@@ -34,6 +34,8 @@ Si algo falla, explícame qué pasó con palabras sencillas y qué tengo que hac
 
 ## Para el administrador
 
+- Para actualizar a una versión nueva, se usa el mensaje de `ACTUALIZAR.md`.
+
 - Dar acceso: en GitHub, repositorio → **Settings → Collaborators → Add people**.
 - Quitar acceso: en la misma pantalla, quita a la persona. Deja de recibir actualizaciones; lo que ya instaló sigue en su computadora.
 - La persona necesita tener instalado Claude Code o Codex antes de empezar.
