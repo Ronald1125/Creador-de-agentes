@@ -35,6 +35,7 @@ No le nombres los modos a la persona; solo actúa.
    - Si da un resultado distinto → agrega un **ayudante nuevo**.
 3. Si el agente era **único** y se le agrega un ayudante, conviértelo en **familia**: el trabajo actual pasa a ser un ayudante (`Ayudantes/<tarea-actual>.md`), y `AGENTS.md` se reemplaza por la plantilla de familia, conservando las reglas, fuentes, órdenes rápidas y conectores que ya tenía. Los documentos de `Contexto/` se reparten entre `Contexto/Comun/` y `Contexto/<tarea-actual>/`: propón el reparto en el resumen de cambios y muévelos solo con el sí de la persona. Explícalo así: "Tu agente ahora va a tener dos ayudantes. Lo que ya hace sigue igual."
 4. Haz solo las preguntas de la fase B y C que cambien para la tarea nueva (conocimiento, formato, conectores, revisión).
+5. Si la persona trae un documento largo nuevo (libro, manual, norma), aplica `09-documentos-grandes.md`, aunque no haya tarea nueva.
 
 ### 4.2 Mejorar (algo no funciona o hay que ajustarlo)
 1. Pide un caso concreto donde falló: "¿Me muestras un ejemplo donde no hizo lo que esperabas?"

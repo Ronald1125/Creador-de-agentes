@@ -2,6 +2,8 @@
 
 Herramienta privada para crear y mantener agentes de IA en Claude Code y en Codex. En lugar de explicarle a alguien cómo estructurar las carpetas de un agente, la IA lo entrevista paso a paso, en lenguaje sencillo, y construye todo: instrucciones, ayudantes, documentos de referencia, memoria, conexiones con programas y, si hace falta, la carpeta compartida para el equipo o la ejecución programada.
 
+Si le das un libro, manual o norma, arma una guía de consulta y propone recetas a partir de sus procedimientos.
+
 También sirve para trabajar sobre agentes que ya existen: ampliarlos con tareas nuevas, mejorarlos, rediseñarlos, actualizarlos a una versión nueva del creador o adoptar agentes hechos a mano.
 
 ## Requisitos

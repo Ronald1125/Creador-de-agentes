@@ -10,6 +10,8 @@ description: [COMPLETAR: qué hace y cuándo usarla, en una o dos frases]
 
 **Usa:** [COMPLETAR: plantillas o documentos de `Contexto/` que necesita]
 
+**Fuente:** [COMPLETAR: «procedimiento de la persona» o documento, capítulo y páginas]
+
 ## Pasos
 
 1. [COMPLETAR: paso concreto y comprobable]

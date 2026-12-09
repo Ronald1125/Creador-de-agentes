@@ -20,6 +20,7 @@ Todas están en `plantillas/` de esta skill. Cópialas a la carpeta del agente y
 | `Recetas/receta/SKILL.plantilla.md` | `Recetas/<nombre>/SKILL.md` | Si hay formato fijo |
 | `Registros/Procesados.md` | `Registros/Procesados.md` | Solo agentes programados |
 | `Registros/Bitacora de ejecuciones.md` | `Registros/Bitacora de ejecuciones.md` | Solo agentes programados |
+| `comun/Contexto/Guia de documento.md` | `Contexto/Guia - <documento>.md` (una por documento largo) | Si hay documentos largos (ver `09-documentos-grandes.md`) |
 | `comun/Instalacion para el equipo.md` | `Contexto/Instalacion para el equipo.md` | Equipo + conectores |
 | `_Creador/Ficha del agente.md` | `_Creador/Ficha del agente.md` | Siempre |
 | `_Creador/Historial de cambios.md` | `_Creador/Historial de cambios.md` | Siempre |
@@ -40,6 +41,7 @@ Crea también la carpeta de resultados con el nombre acordado (por ejemplo `Peri
   - `<!-- SI CONECTORES -->` … `<!-- FIN SI CONECTORES -->`
   - `<!-- SI RECETAS -->` … `<!-- FIN SI RECETAS -->`
   - `<!-- SI REVISION -->` … `<!-- FIN SI REVISION -->`
+  - `<!-- SI GUIAS -->` … `<!-- FIN SI GUIAS -->` (hay documentos largos con guía)
 
   Si la condición se cumple, deja el contenido y borra solo las marcas. Si no, borra todo el bloque, marcas incluidas. Algunas marcas están dentro de una misma línea: aplica la misma regla dentro de esa línea. Al terminar, renumera las listas que hayan quedado con saltos.
 - `<Resultados>`: reemplázalo en **todos** los archivos por el nombre real de la carpeta de resultados. Si el agente es de equipo y cada persona guarda sus propios resultados, reemplázalo por `Documentos/Mis agentes/<Nombre> - Resultados` y, en el árbol de carpetas de `AGENTS.md`, quita esa línea y agrega una nota debajo del árbol: «Los resultados no están en esta carpeta: cada persona los guarda en `Documentos/Mis agentes/<Nombre> - Resultados/` de su computadora».
@@ -76,5 +78,6 @@ Revisa con búsqueda en los archivos, no de memoria:
 - [ ] Si es de equipo: la memoria personal está fuera de la carpeta compartida y `AGENTS.md` indica su ruta.
 - [ ] Si es programado: existen `Registros/`, el bloque "Modo sin supervisión" está activo y la ficha tiene el mensaje fijo de arranque.
 - [ ] Si hay conectores: `_Creador/Revision de conectores.md` está lleno.
+- [ ] Si hay documentos largos: cada uno tiene su texto de trabajo con marcas de página y su guía; el bloque de guías de `AGENTS.md` está activo; las recetas que salen de un documento tienen el campo Fuente con páginas y se verificaron contra esas páginas.
 
 Si algo falla, corrígelo y vuelve a pasar la lista.

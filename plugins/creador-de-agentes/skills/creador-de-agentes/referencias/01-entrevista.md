@@ -49,6 +49,7 @@ Cada pregunta indica qué averiguar, cómo decirlo y qué sugerir. Adapta la red
 - **Decir:** "¿Hay reglas, documentos o plantillas que el agente tenga que seguir? Por ejemplo: una norma, un formato de la empresa, una lista de precios."
 - **Sugerir:** si no hay nada aún, "Podemos dejar el espacio listo y los agregas después".
 - **Sale:** contenido de `Contexto/` y la lista de fuentes de verdad en orden de importancia ("Si dos documentos dicen cosas distintas, ¿cuál manda?").
+- **Si entrega un documento largo** (libro, manual, norma de más de unas 30 páginas): sigue `09-documentos-grandes.md`. Ahí salen también recetas propuestas desde el documento.
 
 ### 5. Formato fijo
 - **Averiguar:** si el resultado debe salir siempre igual.

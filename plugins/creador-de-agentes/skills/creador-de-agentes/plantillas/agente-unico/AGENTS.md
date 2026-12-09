@@ -12,6 +12,9 @@ Eres [COMPLETAR: qué eres, p. ej. «un asistente que prepara la declaración de
 ├── AGENTS.md            Estas instrucciones
 ├── CLAUDE.md            Apunta a este archivo (para Claude Code)
 ├── Contexto/            Reglas, plantillas y documentos de referencia. Solo lectura
+<!-- SI GUIAS -->
+│   └── _texto/          Texto de trabajo de los documentos largos, con marcas de página
+<!-- FIN SI GUIAS -->
 <!-- SI RECETAS -->
 ├── Recetas/             Procedimientos fijos: Recetas/<nombre>/SKILL.md
 <!-- FIN SI RECETAS -->
@@ -45,6 +48,10 @@ Si dos fuentes se contradicen, manda la primera de esta lista:
 3. `Memoria/` y `Recetas/`, que nunca cambian en silencio lo que dice `Contexto/`.
 
 Si crees que un documento de `Contexto/` está mal o desactualizado, avísale a la persona; no lo cambies.
+
+<!-- SI GUIAS -->
+Los documentos largos tienen una guía en `Contexto/` (archivos «Guia - …»). Lee primero la guía y después solo las páginas que indica, en su texto de trabajo de `_texto/`. Cita documento y página en lo que entregues. Si la guía no cubre un tema, busca en el texto de trabajo y avisa a la persona para que se actualice la guía.
+<!-- FIN SI GUIAS -->
 
 ## Reglas que no se rompen
 

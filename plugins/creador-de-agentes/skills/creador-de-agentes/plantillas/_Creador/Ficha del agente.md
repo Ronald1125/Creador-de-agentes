@@ -60,6 +60,14 @@ Archivo del creador de agentes. Sirve para ampliar, mejorar o actualizar este ag
 - Método de programación: [COMPLETAR]
 <!-- FIN SI PERIODICO -->
 
+<!-- SI GUIAS -->
+## Documentos grandes
+
+| Documento | Páginas | Texto | Guía | Recetas que salieron de él | Se comparte con el equipo |
+|---|---|---|---|---|---|
+| [COMPLETAR] | [COMPLETAR] | [COMPLETAR: original / OCR, calidad] | [COMPLETAR: ruta] | [COMPLETAR: o «ninguna»] | [COMPLETAR: sí / no / no aplica] |
+<!-- FIN SI GUIAS -->
+
 ## Supuestos (confirmar con la persona)
 
 - [COMPLETAR: supuestos tomados, o «ninguno»]
