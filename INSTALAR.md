@@ -4,6 +4,8 @@
 
 1. Acepta la invitación al repositorio que te llegó por correo desde GitHub. Si no tienes cuenta de GitHub, créala con ese mismo correo.
 2. Abre Claude Code o Codex (en la app o en la terminal).
+   - En la app de escritorio de ChatGPT: elige **Codex** en el menú de arriba a la izquierda (no «Chat» ni «Work») y abre una carpeta de tu computadora.
+   - En la app de escritorio de Claude: usa la pestaña **Code**, no una conversación normal.
 3. Copia y pega el mensaje de abajo, completo. La IA hace el resto y te avisa cuando tengas que hacer algo, por ejemplo iniciar sesión en GitHub en el navegador.
 
 ---
