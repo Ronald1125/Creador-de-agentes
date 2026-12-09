@@ -6,6 +6,12 @@ Si le das un libro, manual o norma, arma una guía de consulta y propone recetas
 
 También sirve para trabajar sobre agentes que ya existen: ampliarlos con tareas nuevas, mejorarlos, rediseñarlos, actualizarlos a una versión nueva del creador o adoptar agentes hechos a mano.
 
+## Instalación fácil
+
+Acepta la invitación al repositorio y pega en Claude Code o Codex el mensaje de [INSTALAR.md](INSTALAR.md). La IA revisa lo que falta, te guía para iniciar sesión en GitHub e instala el plugin.
+
+La instalación manual de abajo es para quien prefiera hacerlo a mano.
+
 ## Requisitos
 
 - Cuenta de GitHub con acceso a este repositorio (lo da el administrador).
